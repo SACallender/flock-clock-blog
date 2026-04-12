@@ -1,0 +1,154 @@
+---
+// Shared ecosystem nav — matches flockclock.com. "Learn" is active on this site.
+
+interface Props {
+  activePage?: 'home' | 'eggs' | 'feed' | 'learn';
+}
+
+const { activePage = 'learn' } = Astro.props;
+
+const links = [
+  { label: 'Egg Calculator', href: 'https://eggs.flockclock.com', key: 'eggs' },
+  { label: 'Feed Quiz', href: 'https://feed.flockclock.com', key: 'feed' },
+  { label: 'Learn', href: 'https://learn.flockclock.com', key: 'learn' },
+];
+---
+
+<header class="shared-nav">
+  <div class="container nav-inner">
+    <a href="https://flockclock.com" class="wordmark" aria-label="Flock Clock — home">
+      Flock Clock
+    </a>
+
+    <nav class="nav-links" aria-label="Flock Clock ecosystem">
+      {links.map((link) => (
+        <a
+          href={link.href}
+          class:list={['nav-link', { active: activePage === link.key }]}
+          rel="noopener"
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <a href="https://feed.flockclock.com" class="nav-cta" rel="noopener">
+      Take the Feed Quiz <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</header>
+
+<style>
+  .shared-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--cream);
+    border-bottom: 1px solid var(--cream-shadow);
+    padding: 0;
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    height: 60px;
+  }
+
+  .wordmark {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 1.375rem;
+    color: var(--charcoal);
+    text-decoration: none;
+    letter-spacing: -0.015em;
+    line-height: 1;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    display: none;
+    align-items: center;
+    gap: 1.75rem;
+  }
+
+  .nav-link {
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.15s ease;
+    position: relative;
+    padding: 0.25rem 0;
+  }
+
+  .nav-link:hover {
+    color: var(--charcoal);
+  }
+
+  .nav-link.active {
+    color: var(--charcoal);
+    font-weight: 600;
+  }
+
+  .nav-link.active::after {
+    content: "";
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--terracotta);
+    border-radius: 1px;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--barn-red);
+    color: var(--cream);
+    padding: 0.6rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 0.8125rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+
+  .nav-cta:hover {
+    background: var(--barn-red-dark);
+    color: var(--cream);
+    transform: translateY(-1px);
+  }
+
+  @media (min-width: 768px) {
+    .nav-links {
+      display: flex;
+    }
+    .wordmark {
+      font-size: 1.5rem;
+    }
+    .nav-cta {
+      padding: 0.65rem 1.1rem;
+      font-size: 0.875rem;
+    }
+  }
+
+  @media (max-width: 420px) {
+    .wordmark {
+      font-size: 1.0625rem;
+    }
+    .nav-cta {
+      padding: 0.5rem 0.75rem;
+      font-size: 0.75rem;
+    }
+  }
+</style>
