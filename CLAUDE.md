@@ -6,7 +6,9 @@ This file is the operating manual for working on this project. The **spec** live
 
 - **What:** Static content hub for backyard chicken keepers. Hub-and-spoke blog: "Can chickens eat X?" posts grouped by food category. Warm, neighborly, homestead feel — not a SaaS dashboard.
 - **Stack:** Astro + Vercel. No database, no CMS, no auth. Markdown content collections.
-- **Domain:** learn.flockclock.com (cold start — old Vercel project is being deleted; deploy to a new Vercel project, preview on the auto-assigned vercel.app URL, cut over DNS after user approval).
+- **Domain:** learn.flockclock.com — **live and deployed.**
+- **Vercel project:** `flock-clock-blog` (susan-callenders-projects). Auto-deploys from `main`.
+- **GitHub repo:** `SACallender/flock-clock-blog` (private).
 - **Primary CTA destination:** https://feed.flockclock.com (free feed quiz).
 - **Affiliate:** Amazon Associates tag `survivalge0e6-20`. Default search term for every current post: `dried mealworms for chickens`.
 - **Audience:** Women 30-55, suburban/rural US backyard chicken keepers, reading on their phones.
@@ -110,13 +112,12 @@ Every page must have: title tag, unique meta description under 160 chars, canoni
 
 JSON-LD is built by helpers in `src/lib/schema.ts` and serialized by `Layout.astro`. Individual pages pass props, not raw JSON.
 
-## Deploy safety
+## Deploy
 
-- The domain is a **cold start**. The old Vercel project is being deleted by the user.
-- Deploy to a **new Vercel project**, preview on the auto-assigned `*.vercel.app` URL first.
-- **Never cut over DNS / attach the production domain without explicit user approval.** User approves the preview, then cuts over.
-- Vercel auto-deploys from `main` → preview URL. The production domain is attached only after approval.
-- Before any `vercel --prod`, DNS change, or domain attachment, **stop and ask**.
+- **Status:** Live at https://learn.flockclock.com.
+- **Vercel project:** `flock-clock-blog`. Deploys via `vercel --prod` from this directory.
+- **GitHub repo:** `SACallender/flock-clock-blog` (private). Push to `main` to update.
+- DNS is configured (CNAME → `cname.vercel-dns.com`). SSL auto-provisioned by Vercel.
 
 ## Quality gate
 
