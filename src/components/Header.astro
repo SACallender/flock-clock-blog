@@ -1,0 +1,92 @@
+---
+// Minimal nav: wordmark + Feed Quiz CTA. Visible on every page.
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="wordmark" aria-label="Flock Clock Learn — home">
+      Flock Clock <span class="wordmark-accent">Learn</span>
+    </a>
+    <a href="https://feed.flockclock.com" class="nav-cta" rel="noopener">
+      Take the Feed Quiz <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background: var(--cream);
+    border-bottom: 1px solid var(--cream-shadow);
+    padding: 1.125rem 0;
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .wordmark {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 1.375rem;
+    color: var(--charcoal);
+    text-decoration: none;
+    letter-spacing: -0.015em;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .wordmark-accent {
+    color: var(--terracotta-dark);
+    font-style: italic;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: var(--barn-red);
+    color: var(--cream);
+    padding: 0.7rem 1.1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    font-size: 0.875rem;
+    white-space: nowrap;
+    transition: background 0.15s ease, transform 0.15s ease;
+  }
+
+  .nav-cta:hover {
+    background: var(--barn-red-dark);
+    color: var(--cream);
+    transform: translateY(-1px);
+  }
+
+  @media (max-width: 420px) {
+    .site-header {
+      padding: 0.9rem 0;
+    }
+    .wordmark {
+      font-size: 1.0625rem;
+    }
+    .wordmark-accent {
+      display: none;
+    }
+    .nav-cta {
+      padding: 0.55rem 0.75rem;
+      font-size: 0.8125rem;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .site-header {
+      padding: 1.375rem 0;
+    }
+    .wordmark {
+      font-size: 1.5rem;
+    }
+  }
+</style>

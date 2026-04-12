@@ -1,0 +1,104 @@
+---
+import type { GroupKey } from '../data/groups.ts';
+import { groups } from '../data/groups.ts';
+import PostCard from './PostCard.astro';
+
+interface PostData {
+  title: string;
+  excerpt: string;
+  slug: string;
+}
+
+interface Props {
+  groupKey: GroupKey;
+  posts: { data: PostData }[];
+}
+
+const { groupKey, posts } = Astro.props;
+const group = groups[groupKey];
+const gridClass = posts.length >= 3 ? 'post-grid post-grid-three' : 'post-grid post-grid-two';
+---
+
+<section class="group" style={`--accent: ${group.accent}`}>
+  <div class="container">
+    <div class="group-header">
+      <span class="group-tag">{group.label}</span>
+      <h2 class="group-title">{group.label}</h2>
+      <p class="group-tagline">{group.tagline}</p>
+    </div>
+    <div class={gridClass}>
+      {posts.map((post) => <PostCard post={post} groupKey={groupKey} />)}
+    </div>
+  </div>
+</section>
+
+<style>
+  .group {
+    padding: 3.5rem 0;
+  }
+
+  .group + .group {
+    border-top: 1px solid rgba(193, 122, 80, 0.15);
+  }
+
+  .group-header {
+    max-width: 42rem;
+    margin: 0 auto 2.25rem;
+    text-align: center;
+  }
+
+  .group-tag {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    margin-bottom: 0.625rem;
+  }
+
+  .group-title {
+    font-size: 1.875rem;
+    margin: 0 0 0.625rem;
+    letter-spacing: -0.015em;
+  }
+
+  .group-tagline {
+    font-size: 1rem;
+    color: var(--muted);
+    margin: 0;
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+
+  .post-grid {
+    display: grid;
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 640px) {
+    .post-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .post-grid-three {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (min-width: 768px) {
+    .group {
+      padding: 5rem 0;
+    }
+    .group-title {
+      font-size: 2.375rem;
+    }
+    .group-tagline {
+      font-size: 1.125rem;
+    }
+  }
+</style>

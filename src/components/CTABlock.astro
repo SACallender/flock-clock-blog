@@ -1,0 +1,97 @@
+---
+// Full-bleed conversion block. Appears at the bottom of the homepage and every post.
+---
+
+<section class="cta-block">
+  <div class="container-narrow">
+    <h2 class="cta-title">Your flock's diet matters more than any single treat.</h2>
+    <p class="cta-body">
+      Get a personalized feeding plan built for your actual hens —
+      not generic advice from the internet.
+    </p>
+    <a href="https://feed.flockclock.com" class="cta-button" rel="noopener">
+      Take the Free Feed Quiz <span aria-hidden="true">→</span>
+    </a>
+    <p class="cta-footnote">Takes 60 seconds. Totally free.</p>
+  </div>
+</section>
+
+<style>
+  .cta-block {
+    background:
+      radial-gradient(ellipse at center top, rgba(255, 248, 240, 0.08), transparent 60%),
+      var(--barn-red);
+    color: var(--cream);
+    padding: 4rem 0;
+    text-align: center;
+    position: relative;
+  }
+
+  .cta-title {
+    font-family: var(--font-serif);
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    color: var(--cream);
+    max-width: 24ch;
+    margin: 0 auto 1rem;
+  }
+
+  .cta-body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 248, 240, 0.88);
+    max-width: 34rem;
+    margin: 0 auto 1.875rem;
+  }
+
+  .cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--cream);
+    color: var(--barn-red);
+    padding: 1.125rem 2rem;
+    min-height: 56px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .cta-button:hover {
+    background: #fff;
+    color: var(--barn-red);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+  }
+
+  .cta-footnote {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    color: rgba(255, 248, 240, 0.7);
+    margin: 1.25rem 0 0;
+    letter-spacing: 0.01em;
+  }
+
+  @media (min-width: 768px) {
+    .cta-block {
+      padding: 5.5rem 0;
+    }
+    .cta-title {
+      font-size: 2.25rem;
+    }
+    .cta-body {
+      font-size: 1.125rem;
+    }
+    .cta-button {
+      font-size: 1.0625rem;
+      padding: 1.25rem 2.25rem;
+    }
+  }
+</style>

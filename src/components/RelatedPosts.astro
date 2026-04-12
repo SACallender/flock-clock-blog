@@ -1,0 +1,61 @@
+---
+import { getCollection } from 'astro:content';
+import type { GroupKey } from '../data/groups.ts';
+import PostCard from './PostCard.astro';
+
+interface Props {
+  slugs: string[];
+}
+
+const { slugs } = Astro.props;
+const allPosts = await getCollection('posts');
+
+const related = slugs
+  .map((slug) => allPosts.find((p) => p.data.slug === slug))
+  .filter((p): p is NonNullable<typeof p> => p !== undefined);
+---
+
+{related.length > 0 && (
+  <section class="related">
+    <h2 class="related-title">Keep reading</h2>
+    <div class="related-grid">
+      {related.map((post) => (
+        <PostCard
+          post={{ data: { title: post.data.title, excerpt: post.data.excerpt, slug: post.data.slug } }}
+          groupKey={post.data.group as GroupKey}
+        />
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .related {
+    margin: 3.5rem 0 2rem;
+  }
+
+  .related-title {
+    font-size: 1.5rem;
+    margin: 0 0 1.5rem;
+    text-align: center;
+    letter-spacing: -0.01em;
+  }
+
+  .related-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+  }
+
+  @media (min-width: 640px) {
+    .related-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 768px) {
+    .related-title {
+      font-size: 1.75rem;
+    }
+  }
+</style>

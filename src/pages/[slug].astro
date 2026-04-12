@@ -1,0 +1,85 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import PostHeader from '../components/PostHeader.astro';
+import Prose from '../components/Prose.astro';
+import AffiliateCard from '../components/AffiliateCard.astro';
+import CTABlock from '../components/CTABlock.astro';
+import RelatedPosts from '../components/RelatedPosts.astro';
+import { buildArticleSchema, buildFAQPageSchema } from '../lib/schema.ts';
+import type { GroupKey } from '../data/groups.ts';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map((post) => ({
+    params: { slug: post.data.slug },
+    props: { post },
+  }));
+}
+
+type Props = {
+  post: Awaited<ReturnType<typeof getCollection<'posts'>>>[number];
+};
+
+const { post } = Astro.props as Props;
+const { Content } = await render(post);
+
+const groupKey = post.data.group as GroupKey;
+
+const schemas = [
+  buildArticleSchema({
+    title: post.data.title,
+    description: post.data.excerpt,
+    slug: post.data.slug,
+  }),
+  buildFAQPageSchema([
+    { question: post.data.question, answer: post.data.answer },
+  ]),
+];
+
+const title = `${post.data.title} | Flock Clock Learn`;
+---
+
+<Layout
+  title={title}
+  description={post.data.excerpt}
+  ogType="article"
+  schema={schemas}
+>
+  <article>
+    <div class="container-narrow article-wrap">
+      <Breadcrumb groupKey={groupKey} title={post.data.title} />
+      <PostHeader
+        groupKey={groupKey}
+        title={post.data.title}
+        deck={post.data.excerpt}
+      />
+      <Prose>
+        <Content />
+      </Prose>
+      <AffiliateCard
+        productName="Dried Mealworms"
+        description="The treat every hen actually runs for — a simple protein boost they'll line up at your feet for."
+        searchTerm={post.data.affiliateSearch}
+      />
+    </div>
+    <CTABlock />
+    <div class="container-narrow">
+      <RelatedPosts slugs={post.data.related} />
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .article-wrap {
+    padding-top: 2.75rem;
+    padding-bottom: 1rem;
+  }
+
+  @media (min-width: 768px) {
+    .article-wrap {
+      padding-top: 3.5rem;
+    }
+  }
+</style>

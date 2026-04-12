@@ -1,0 +1,70 @@
+---
+import type { GroupKey } from '../data/groups.ts';
+import { groups } from '../data/groups.ts';
+
+interface Props {
+  groupKey: GroupKey;
+  title: string;
+  deck: string;
+}
+
+const { groupKey, title, deck } = Astro.props;
+const group = groups[groupKey];
+---
+
+<header class="post-header" style={`--accent: ${group.accent}`}>
+  <span class="group-tag">{group.label}</span>
+  <h1 class="post-title">{title}</h1>
+  <p class="post-deck">{deck}</p>
+  <hr class="divider" />
+</header>
+
+<style>
+  .post-header {
+    margin-bottom: 2rem;
+  }
+
+  .group-tag {
+    display: inline-block;
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--accent);
+    margin-bottom: 0.875rem;
+  }
+
+  .post-title {
+    font-size: 2.125rem;
+    line-height: 1.1;
+    margin: 0 0 0.875rem;
+    letter-spacing: -0.02em;
+    color: var(--charcoal);
+  }
+
+  .post-deck {
+    font-size: 1.125rem;
+    color: var(--muted);
+    margin: 0 0 1.75rem;
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    max-width: 42ch;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid rgba(193, 122, 80, 0.35);
+    width: 3rem;
+    margin: 0;
+  }
+
+  @media (min-width: 768px) {
+    .post-title {
+      font-size: 2.75rem;
+    }
+    .post-deck {
+      font-size: 1.25rem;
+    }
+  }
+</style>

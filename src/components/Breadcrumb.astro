@@ -1,0 +1,56 @@
+---
+import type { GroupKey } from '../data/groups.ts';
+import { groups } from '../data/groups.ts';
+
+interface Props {
+  groupKey: GroupKey;
+  title: string;
+}
+
+const { groupKey, title } = Astro.props;
+const group = groups[groupKey];
+---
+
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="/">Home</a>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="group-name">{group.label}</span>
+  <span class="sep" aria-hidden="true">›</span>
+  <span class="current" aria-current="page">{title}</span>
+</nav>
+
+<style>
+  .breadcrumb {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    color: var(--muted-soft);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+    line-height: 1.4;
+  }
+
+  .breadcrumb a {
+    color: var(--terracotta-dark);
+    text-decoration: none;
+  }
+
+  .breadcrumb a:hover {
+    text-decoration: underline;
+  }
+
+  .sep {
+    color: var(--muted-soft);
+  }
+
+  .group-name {
+    color: var(--muted);
+  }
+
+  .current {
+    color: var(--charcoal);
+    font-weight: 500;
+  }
+</style>

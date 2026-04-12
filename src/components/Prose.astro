@@ -1,0 +1,87 @@
+---
+// Wraps rendered markdown with typography styles.
+---
+
+<div class="prose">
+  <slot />
+</div>
+
+<style is:global>
+  .prose {
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    color: var(--charcoal);
+  }
+
+  .prose > p {
+    margin: 0 0 1.25rem;
+  }
+
+  .prose h2 {
+    font-family: var(--font-serif);
+    font-size: 1.375rem;
+    font-weight: 700;
+    margin: 2.25rem 0 0.75rem;
+    color: var(--charcoal);
+    letter-spacing: -0.01em;
+  }
+
+  .prose h3 {
+    font-family: var(--font-serif);
+    font-size: 1.1875rem;
+    font-weight: 600;
+    margin: 1.75rem 0 0.5rem;
+    color: var(--charcoal);
+  }
+
+  .prose strong {
+    font-weight: 700;
+    color: var(--charcoal);
+  }
+
+  .prose em {
+    font-style: italic;
+  }
+
+  .prose a {
+    color: var(--terracotta-dark);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .prose a:hover {
+    color: var(--barn-red);
+  }
+
+  .prose ul,
+  .prose ol {
+    margin: 0 0 1.25rem;
+    padding-left: 1.5rem;
+  }
+
+  .prose li {
+    margin-bottom: 0.4rem;
+  }
+
+  .prose blockquote {
+    margin: 1.5rem 0;
+    padding: 0.5rem 0 0.5rem 1.25rem;
+    border-left: 3px solid var(--terracotta);
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  @media (min-width: 768px) {
+    .prose {
+      font-size: 1.125rem;
+    }
+    .prose h2 {
+      font-size: 1.5rem;
+    }
+    .prose h3 {
+      font-size: 1.25rem;
+    }
+  }
+</style>

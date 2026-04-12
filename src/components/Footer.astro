@@ -1,0 +1,51 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="disclosure">
+      Flock Clock Learn is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn fees by linking to Amazon.com and affiliated sites.
+    </p>
+    <p class="copy">
+      © {year} Flock Clock ·
+      <a href="https://feed.flockclock.com">Take the feed quiz</a>
+    </p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--cream-shadow);
+    border-top: 1px solid rgba(193, 122, 80, 0.2);
+    padding: 3rem 0 3.5rem;
+    margin-top: 0;
+    color: var(--charcoal);
+  }
+
+  .disclosure {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    line-height: 1.6;
+    color: var(--muted);
+    max-width: 44rem;
+    margin: 0 0 1rem;
+  }
+
+  .copy {
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    color: var(--muted-soft);
+    margin: 0;
+  }
+
+  .copy a {
+    color: var(--terracotta-dark);
+    text-decoration: none;
+  }
+
+  .copy a:hover {
+    color: var(--barn-red);
+    text-decoration: underline;
+  }
+</style>

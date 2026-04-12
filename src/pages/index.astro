@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
+import GroupSection from '../components/GroupSection.astro';
+import CTABlock from '../components/CTABlock.astro';
+import { groupOrder } from '../data/groups.ts';
+import { buildWebsiteSchema, buildFAQPageSchema } from '../lib/schema.ts';
+
+const allPosts = await getCollection('posts');
+
+const postsByGroup = groupOrder.map((key) => ({
+  key,
+  posts: allPosts
+    .filter((p) => p.data.group === key)
+    .map((p) => ({
+      data: { title: p.data.title, excerpt: p.data.excerpt, slug: p.data.slug },
+    })),
+}));
+
+const faqs = allPosts.map((p) => ({
+  question: p.data.question,
+  answer: p.data.answer,
+}));
+
+const schemas = [buildWebsiteSchema(), buildFAQPageSchema(faqs)];
+
+const title = "Flock Clock Learn — Simple answers for what chickens can eat";
+const description =
+  "Practical, neighborly feeding answers for backyard chicken keepers. What fruits, grains, and everyday treats are safe for your flock — and what to skip.";
+---
+
+<Layout title={title} description={description} schema={schemas}>
+  <Hero />
+  {postsByGroup.map(({ key, posts }) => (
+    posts.length > 0 && <GroupSection groupKey={key} posts={posts} />
+  ))}
+  <CTABlock />
+</Layout>

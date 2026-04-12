@@ -1,0 +1,97 @@
+---
+// Homepage hero. Warm radial gradient, Lora display headline, DM Sans deck, CTA.
+---
+
+<section class="hero">
+  <div class="container">
+    <h1 class="hero-title">
+      Simple answers for what your chickens can (and can't) eat.
+    </h1>
+    <p class="hero-deck">
+      Straightforward feeding guidance from people who actually keep chickens —
+      no clinical jargon, no filler.
+    </p>
+    <a href="https://feed.flockclock.com" class="hero-cta" rel="noopener">
+      Take the free feed quiz <span aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
+<style>
+  .hero {
+    position: relative;
+    padding: 3.5rem 0 3rem;
+    background:
+      radial-gradient(ellipse 80% 60% at center 30%, rgba(193, 122, 80, 0.18), transparent 70%),
+      radial-gradient(ellipse 90% 70% at center bottom, rgba(212, 168, 67, 0.12), transparent 65%),
+      var(--cream-shadow);
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero-title {
+    font-size: 2.25rem;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    max-width: 22ch;
+    margin: 0 auto 1.125rem;
+    color: var(--charcoal);
+  }
+
+  .hero-deck {
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    color: var(--muted);
+    max-width: 36rem;
+    margin: 0 auto 2rem;
+    font-family: var(--font-sans);
+  }
+
+  .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: var(--barn-red);
+    color: var(--cream);
+    padding: 1.125rem 2rem;
+    min-height: 56px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.01em;
+    box-shadow: 0 4px 16px rgba(139, 58, 58, 0.18);
+    transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  .hero-cta:hover {
+    background: var(--barn-red-dark);
+    color: var(--cream);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 22px rgba(139, 58, 58, 0.26);
+  }
+
+  @media (min-width: 768px) {
+    .hero {
+      padding: 6rem 0 5rem;
+    }
+    .hero-title {
+      font-size: 3.5rem;
+      line-height: 1.05;
+    }
+    .hero-deck {
+      font-size: 1.1875rem;
+    }
+    .hero-cta {
+      font-size: 1.0625rem;
+      padding: 1.25rem 2.25rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .hero-title {
+      font-size: 4rem;
+    }
+  }
+</style>
