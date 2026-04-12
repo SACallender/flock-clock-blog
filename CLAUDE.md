@@ -25,7 +25,9 @@ flock-clock-blog/
 ├── public/
 │   └── robots.txt
 └── src/
-    ├── components/      # Reusable .astro components
+    ├── components/
+    │   ├── SharedNav.astro  # Ecosystem nav — matches flockclock.com, "Learn" active
+    │   └── ...              # Other reusable .astro components
     ├── content/
     │   └── posts/       # Markdown, one file per post, frontmatter-driven
     ├── data/
@@ -56,6 +58,15 @@ These come from [BUILD-CONTEXT.md](BUILD-CONTEXT.md) and must never be violated:
 8. **Body font is DM Sans at 16px minimum with line-height 1.7.**
 9. **All colors reference CSS variables** in `src/styles/global.css`. No hex literals in components.
 10. **All Amazon URLs go through `src/lib/amazon.ts`.** The affiliate tag appears in exactly one place in the codebase.
+
+## Shared nav
+
+The blog uses the ecosystem-wide `SharedNav.astro` component (identical to the one on flockclock.com). It replaced the old blog-only `Header.astro`.
+- Wordmark: "Flock Clock" (Lora 700), links to flockclock.com
+- Links: Egg Calculator | Feed Quiz | Learn (hidden on mobile)
+- CTA: "Take the Feed Quiz →" (barn red button)
+- "Learn" link shows active state (terracotta underline) on this site
+- If the nav design changes, update both this site and flockclock.com to keep them in sync
 
 ## Voice
 
