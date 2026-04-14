@@ -2,19 +2,35 @@
 title: "Can Chickens Eat Rice?"
 slug: "can-chickens-eat-rice"
 group: "grains"
-excerpt: "Yes — cooked or raw. The old warning about raw rice exploding in a bird's stomach is a myth."
+excerpt: "Chickens can eat rice — cooked or raw. The old myth about birds and rice isn't true. Here's what to know and how much is fine."
 question: "Can chickens eat rice?"
-answer: "Yes, chickens can eat both cooked and raw rice safely. The old myth about raw rice being dangerous to birds isn't true. Cooked is more appealing and easier on their digestion, and either way, keep it as an occasional treat — not a replacement for layer feed."
+answer: "Yes — cooked or raw, white or brown. The old myth about rice expanding in birds' stomachs and causing problems isn't true for chickens. That one has been floating around for decades and it just won't die."
 related: ["can-chickens-eat-bread"]
 affiliateSearch: "dried mealworms for chickens"
 ---
 
-Yes — cooked rice is safe, and the old myth about raw rice expanding and exploding in a bird's stomach is just that, a myth. That said, cooked is still the better call most of the time.
+Yes — cooked or raw, white or brown. The old myth about rice expanding in birds' stomachs and causing problems isn't true for chickens (or any bird, really). That one has been floating around for decades and it just won't die.
 
-## Why
+## Cooked vs. raw
 
-Cooked rice is easier on a hen's digestion and more appealing to her. Raw rice is not dangerous, but it absorbs water slowly and is not much of a draw — most of it ends up kicked around in the dirt. Like bread, rice is mostly starch. Fine as an occasional treat, not something to lean on. White or brown both work; brown has a little more fiber.
+Both are fine. Cooked rice is easier to eat and most flocks prefer it. Raw rice is harder and takes more effort to peck at, but it won't cause harm. If you've got leftover rice from dinner, toss it in the run. If you've got dry rice and nothing else to do with it, that works too.
 
-## Specific tip
+Brown rice has slightly more nutritional value — a bit more fiber and B vitamins. In practice, the difference between white and brown rice for a chicken is negligible. Neither is a meaningful source of protein, which is what your hens actually need.
 
-Save the last spoonful from dinner instead of cooking rice specifically for the flock. A small handful per hen, plain and unsalted, mixed with a few greens or a sprinkle of mealworms makes a much better treat than rice on its own.
+## The same caution as bread
+
+Rice fills them up without contributing much. A scoop of leftover rice split among a flock is a treat. A bowl of rice every day starts displacing the layer feed that actually matters. Same story as bread — not harmful, not helpful, takes the place of something better.
+
+## When rice actually makes sense
+
+Mixing a little warm cooked rice into their feed on a cold morning isn't a bad move. It adds some warmth and variety without going overboard. Think of it as a vehicle, not the destination — a spoonful of rice with their regular feed stirred in is more useful than rice on its own.
+
+## Bottom line
+
+Safe, easy, and fine as an occasional leftover treat. The bird-and-rice myth is false. Just don't let it become a daily staple — your hens need protein and calcium, and rice delivers neither.
+
+---
+
+*If you're ever wondering whether your flock's diet is actually balanced — or whether the treats and scraps have quietly become a bigger part of it than you realized — the quiz sorts it out in about three minutes.*
+
+*[Get your flock's feed plan →](https://feed.flockclock.com)*

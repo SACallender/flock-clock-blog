@@ -2,19 +2,39 @@
 title: "Can Chickens Eat Bread?"
 slug: "can-chickens-eat-bread"
 group: "grains"
-excerpt: "In small amounts, yes — but bread is easy to overdo, and moldy bread is a hard no."
+excerpt: "Chickens can eat bread, but it's mostly empty calories. Here's why it fills them up without helping them, and what to offer instead."
 question: "Can chickens eat bread?"
-answer: "Yes, chickens can eat small amounts of plain bread as an occasional treat. Avoid moldy bread entirely, and don't let bread replace their layer feed — it fills the crop without offering much nutrition."
+answer: "They can. Whether they should is a different question. Bread isn't toxic, but it's basically empty carbs — it fills them up, gives them almost nothing nutritionally, and takes the place of feed that would actually help them."
 related: ["can-chickens-eat-rice"]
 affiliateSearch: "dried mealworms for chickens"
 ---
 
-In small amounts, yes — but bread is one of those treats that is easy to overdo. It fills crops without offering much nutrition, and that is the real problem.
+They can. Whether they should is a different question.
 
-## Why
+Bread isn't toxic. It won't make your chickens sick. But it's basically empty carbs — it fills them up, gives them almost nothing nutritionally, and takes the place of feed that would actually help them lay, grow feathers, and stay healthy. It's the chicken equivalent of eating a whole sleeve of crackers for dinner.
 
-Bread is mostly empty carbs for a laying hen. She will happily eat a slice, and then pass up the layer feed that actually has the calcium and protein she needs to make a good egg. Moldy bread is a harder no — some molds produce toxins that are dangerous to chickens, even in small amounts. If you would not eat it, the flock should not either.
+## Why it's not great
 
-## Specific tip
+Layer feed is formulated to deliver specific ratios of protein, calcium, and micronutrients. When a hen fills up on bread, she eats less feed, and the nutritional math stops working. Over time, that shows up as thinner shells, slower laying, and feathers that look a little off.
 
-If you are clearing out the bread box, tear one slice into small pieces and scatter it across the run as enrichment instead of dumping a whole loaf in. Skip anything sugary, anything with visible mold, and anything with raisins or seeds you would not normally feed chickens. Plain is best.
+A small piece of bread torn up among a flock once in a while? Fine. A regular habit of tossing stale bread into the run because it feels like you're giving them something? That's where it starts to work against you.
+
+## The moldy bread question
+
+Don't. Mold produces mycotoxins that are genuinely harmful to chickens. If the bread is stale but clean, that's one thing. If it's got visible mold — green spots, white fuzz, any of it — it goes in the trash, not the coop.
+
+## What to offer instead
+
+If you're looking for a treat that actually contributes something, dried mealworms are a much better option. High protein, well-loved by virtually every flock, and they don't crowd out nutritional value the way bread does.
+
+Pearl doesn't care about bread. She'll peck at it if nothing better is available, but she won't chase it. She will, however, fight a hen twice her size for a mealworm.
+
+## Bottom line
+
+Not harmful in small amounts. Not helpful in any amount. If you've got stale bread and chickens, a little piece won't hurt — but it's worth knowing it's not doing them any favors.
+
+---
+
+*The treat-to-feed balance is one of the things the quiz actually evaluates. If you're not sure whether your flock's overall diet is working — or if treats have quietly taken over more than they should — it takes three minutes and gives you a specific plan.*
+
+*[Take the free feed quiz →](https://feed.flockclock.com)*

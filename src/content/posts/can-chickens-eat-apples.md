@@ -2,19 +2,39 @@
 title: "Can Chickens Eat Apples?"
 slug: "can-chickens-eat-apples"
 group: "fruits"
-excerpt: "Yes — a classic safe treat. Core them first and skip the seeds as a simple habit."
+excerpt: "Apples are safe for chickens — just remove the seeds first. They contain amygdalin, which breaks down into cyanide. Everything else is fine."
 question: "Can chickens eat apples?"
-answer: "Yes, chickens can eat apples. The flesh is entirely safe and healthy. Apple seeds contain trace amounts of a compound that releases cyanide when chewed, so it's a sensible habit to core the apple first — though a stray seed or two won't harm a hen."
+answer: "Yes. Apples are safe, well-liked, and a classic backyard chicken treat. Apple seeds contain amygdalin, which breaks down into cyanide — core the apple before you toss it in. The flesh, skin, and everything else is completely fine."
 related: ["can-chickens-eat-bananas", "can-chickens-eat-strawberries"]
 affiliateSearch: "dried mealworms for chickens"
 ---
 
-Yes — apples are a classic, safe treat. The one thing to skip is the seeds, which contain trace amounts of a compound that releases cyanide when chewed.
+Yes. Apples are safe, well-liked, and a classic backyard chicken treat for good reason. There's one part you should skip, and it's easy to remember once you know it.
 
-## Why
+## The seeds
 
-Apples are a good source of fiber, vitamin C, and antioxidants. In the quantities a hen eats, a stray seed or two is not going to hurt anyone — this is not a panic point. It is just a simple habit: core the apple before it goes in the run, and the question never comes up. The flesh itself is entirely fine, skin and all.
+Apple seeds contain amygdalin, which breaks down into cyanide. The amount in a few seeds isn't going to acutely harm a full-grown hen, but there's no reason to offer them when the fix is so simple — core the apple before you toss it in, or slice around the core. Done.
 
-## Specific tip
+The flesh, skin, and everything else is completely fine.
 
-Slice or quarter the apple (no seeds) and toss it straight into the run. In cold weather, a warm baked apple is a hit — no sugar added, just soft and fragrant. Skip anything with added caramel, cinnamon sugar, or syrup from human recipes. Plain apple is what you are after.
+## How to offer them
+
+Slice or quarter before throwing in the run. A whole apple is awkward to eat and leads to one hen running off with the whole thing while everyone else chases her around the yard. (This is entertaining but inefficient.) Sliced means everyone gets some and you get a calmer afternoon.
+
+Soft, overripe apples work great — the texture is easy to peck at and the hens don't need them to be pretty. Windfalls from a tree are ideal if you have them. Just core them first.
+
+## In fall especially
+
+Apples and chickens go well together in the fall when apples are everywhere and cheap. A few slices a day as a treat, alongside their regular feed, is a good autumnal routine. It also happens to be right before or during molt for many flocks — extra nutrition from varied treats isn't a bad thing during that stretch.
+
+Pearl is indifferent to apples, for what it's worth. She tolerates them. She does not run for them the way she runs for grapes. Hens have opinions.
+
+## Bottom line
+
+Safe, easy, widely available. Core them first, slice them up, and enjoy the chaos of a small flock encountering a good apple variety for the first time.
+
+---
+
+*Treats are part of the fun of keeping chickens. What's under the treats — the base feed, the timing, the protein percentage — is what actually drives how your flock lays, looks, and handles the hard seasons. The quiz figures out what your birds specifically need.*
+
+*[Get your flock's personalized feed plan →](https://feed.flockclock.com)*

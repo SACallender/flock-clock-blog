@@ -2,19 +2,33 @@
 title: "Can Chickens Eat Grapes?"
 slug: "can-chickens-eat-grapes"
 group: "fruits"
-excerpt: "Yes — but halve them first. The real risk with grapes isn't toxicity, it's choking."
+excerpt: "Grapes are safe for chickens — cut them in half first. Here's how much to feed, why halving matters, and what to watch for."
 question: "Can chickens eat grapes?"
-answer: "Yes, grapes are fine as an occasional treat. The main concern is choking, so halve or quarter them before offering — and keep the portion small since grapes are sugary."
+answer: "Yes. Grapes are safe, occasional, and genuinely fun to watch. Cut them in half before you throw them in the run — whole grapes are a choking risk, not a toxicity one."
 related: ["can-chickens-eat-bananas", "can-chickens-eat-apples"]
 affiliateSearch: "dried mealworms for chickens"
 ---
 
-Yes — grapes are fine as an occasional treat. They are sweet enough that hens will drop everything and come running, so moderation matters more than anything else.
+Yes. Grapes are safe, occasional, and genuinely fun to watch. Cut them in half before you throw them in the run. That's the whole rule.
 
-## Why
+## Why the halving matters
 
-Grapes are mostly water and natural sugar, with small amounts of vitamin K and antioxidants. Fun, not essential. The real risk is not the grape itself — it is choking. A whole grape is about the size of a hen's throat, and a startled bird swallowing in a hurry can get into trouble.
+It's not about toxicity — grapes aren't toxic to chickens. It's about choking. A whole grape is roughly the size of a hen's throat, and when six birds are sprinting toward the same treat and everyone's swallowing in a hurry, bad things can happen. Halve them. Problem solved. For bantams or young birds, quarter them.
 
-## Specific tip
+Pearl, my Blue Australorp, has a specific move where she grabs a grape half, runs to the far corner of the run so nobody can follow, and then just stands there daring anyone to come near her. Every time. Without fail.
 
-Slice grapes in half before tossing them in the run. For chicks or bantams, quarter them. Five or six halves per hen is plenty for a treat session — they do not need a whole bunch split between them, and too much sugar crowds out the layer feed they actually need.
+## How much is too much
+
+Five or six halves per hen is a treat session. A whole bunch split between four birds is a sugar problem. Too much sweet fruit and they start skipping the layer feed — which is where their actual nutrition comes from. Grapes are dessert, not the meal.
+
+Too much sugar in the diet also crowds out protein, and protein is what drives egg production and feather quality. If your hens are looking a little rough or laying inconsistently, the treat situation is worth looking at before anything else.
+
+## Bottom line
+
+Safe? Yes. Healthy? Not really — mostly water and sugar with a little vitamin K. Worth doing occasionally because your hens will be absolutely delighted? Also yes.
+
+---
+
+*What your flock eats the other 99% of the time matters more than any single treat. If you're not sure your feed setup is actually working for your birds, the quiz takes three minutes and gives you a straight answer built around your specific flock.*
+
+*[Find out what your flock actually needs →](https://feed.flockclock.com)*
