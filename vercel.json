@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://flockclock.com/learn", "permanent": true },
+    { "source": "/sitemap-index.xml", "destination": "https://flockclock.com/sitemap-index.xml", "permanent": true },
+    { "source": "/sitemap-0.xml", "destination": "https://flockclock.com/sitemap-0.xml", "permanent": true },
+    { "source": "/robots.txt", "destination": "https://flockclock.com/robots.txt", "permanent": true },
+    { "source": "/:slug((?!_astro|favicon).*)", "destination": "https://flockclock.com/learn/:slug", "permanent": true }
+  ]
+}
